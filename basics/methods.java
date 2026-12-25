@@ -4,23 +4,32 @@ import java.util.Scanner;
 
 public class methods {
 
-  static void table_of_n(int n){
+  static int add(int a, int b) {
+    int ans = a + b;
+    return ans;
+  }
 
-    for(int i = 1;i<=10;i++){
+  static void table_of_n(int n) {
 
-      System.out.println(n+"*"+i+"="+(n*i));
+    for (int i = 1; i <= 10; i++) {
+
+      System.out.println(n + "*" + i + "=" + (n * i));
 
     }
+    int ans = add(3, 4);
+
+    System.out.println(ans);
 
   }
-  public static void main(){
-  Scanner sc = new Scanner(System.in);
 
-        System.out.println("enter the value of n: ");
-        int n = sc.nextInt();
-        table_of_n(n);
+  public static void main() {
+    Scanner sc = new Scanner(System.in);
 
-        sc.close();
+    System.out.println("enter the value of n: ");
+    int n = sc.nextInt();
+    table_of_n(n);
+
+    sc.close();
 
   }
 
