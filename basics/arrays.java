@@ -38,7 +38,7 @@ for(int i = 0; i<=n-1;i++){
   arr[i]= sc.nextInt();
 }
 
-System.out.println("values stored in arr[5]: ");
+System.out.println("Yours arrays contains: ");
 //print
 for(int val:arr){
   System.out.println(val);
