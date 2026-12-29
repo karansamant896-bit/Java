@@ -60,56 +60,78 @@ public class arrays {
     // System.out.println(arr[index]);
     // }
 
+    // int arr[] = new int[5];
+    // Scanner sc = new Scanner(System.in);
+    // int n = arr.length;
+    // int sum = 0;
 
-//     int arr[] = new int[5];
-//     Scanner sc = new Scanner(System.in);
-//     int n = arr.length;
-//     int sum = 0;
+    // for(int i = 0; i<= n-1;i++){
+    // System.out.println("provide the input for index "+i);
+    // arr[i] = sc.nextInt();
+    // sum = sum + arr[i];
+    // }
+    // System.out.println("sum of the elements in your: " + sum);
 
-//     for(int i = 0; i<= n-1;i++){
-//       System.out.println("provide the input for index "+i);
-//       arr[i] = sc.nextInt();
-//       sum = sum + arr[i];
-//     }
-// System.out.println("sum of the elements in your: " + sum);
+    // sc.close();
 
-// sc.close();
+    // int arr[] = new int[5];
+    // Scanner sc = new Scanner(System.in);
+    // int n = arr.length;
+    // int sum = 1;
 
+    // for(int i = 0; i<=n-1;i++){
+    // System.out.println("Provide the input for the index "+i);
+    // arr[i] = sc.nextInt();
+    // sum = sum*arr[i];
+    // }
+    // System.out.println("multiplication of all the values in your array: "+sum);
 
+    // sc.close();
 
-// int arr[] = new int[5];
-// Scanner sc = new Scanner(System.in);
-// int n = arr.length;
-// int sum = 1;
+    // int arr[] = new int[5];
+    // Scanner sc = new Scanner(System.in);
+    // int n = arr.length;
 
-// for(int i = 0; i<=n-1;i++){
-// System.out.println("Provide the input for the index "+i);
-//  arr[i] = sc.nextInt();
-//  sum = sum*arr[i];
-// }
-// System.out.println("multiplication of all the values in your array: "+sum);
+    // for(int i = 0; i<=n-1; i++){
+    // System.out.println("Provide the input for the index "+i);
+    // arr[i] = sc.nextInt();
 
-// sc.close();
+    // }
+    // int max = arr[0];
+    // for(int i = 1; i < n; i++) // index yha pe i = 1 se start hora kyu ki index 0 ki value max mai pehele se input kardi hai aur i = 1 karke time bach raha hai.
+    
+    // {
+    // if (arr[i]>max) {
+    // max = arr[i];
+    // }
+    // }
+
+    // System.out.println( max +" is the biggest input in array");
+    // sc.close();
+
 
 int arr[] = new int[5];
 Scanner sc = new Scanner(System.in);
 int n = arr.length;
 
 for(int i = 0; i<=n-1; i++){
-System.out.println("Provide the input for the index "+i);
-arr[i] = sc.nextInt();
+    System.out.println("Provide the input for the index "+i);
+    arr[i] = sc.nextInt();
 
-}
-int max = arr[0];
-for(int i = 1; i < n; i++) // index yha pe i = 1 se start hora kyu ki index 0 ki value max mai pehele se input kardi hai aur i = 1 karke time bach raha hai.
-  {
-if (arr[i]>max) {
-  max = arr[i];
-}
-}
+    }
+    int small = arr[0];
+    for(int i = 1; i < n; i++) //  index yha pe i = 1 se start hora kyu ki index 0 ki value max mai pehele se input kardi hai aur i = 1 karke time bach raha hai.
+    
+    {
+    if (arr[i]<small) {
+    small = arr[i];
+    }
+    }
 
-System.out.println( max +" is the biggest input in array");
-sc.close();
+    System.out.println( small +" is the smallest input in array");
+    sc.close();
+
+
 
 
   }
