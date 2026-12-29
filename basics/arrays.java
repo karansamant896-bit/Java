@@ -172,27 +172,57 @@ public class arrays {
 
 
 
+// int arr[][] = new int[2][3];
+// Scanner sc = new Scanner(System.in);
+
+// for(int i=0;i<=arr.length-1;i++){
+//   for(int j =0; j<=arr[i].length-1;j++){
+//     System.out.println("provide value for row = "+i+" and for column = "+ j);
+//     arr[i][j] = sc.nextInt();
+
+//   }
+// }
+// sc.close();
+
+// System.out.println("your 2D array = ");
+
+// for(int i = 0 ; i<= arr.length-1;i++){
+//   for(int j = 0; j<= arr[i].length-1;j++){
+//     System.out.print(arr[i][j]+" ");
+//   }
+//     System.out.println();
+
+// }
+
+
+
+
+
 int arr[][] = new int[2][3];
 Scanner sc = new Scanner(System.in);
 
-for(int i=0;i<=arr.length-1;i++){
-  for(int j =0; j<=arr[i].length-1;j++){
-    System.out.println("provide value for row = "+i+" and for column = "+ j);
-    arr[i][j] = sc.nextInt();
 
-  }
+for(int i=0; i<=arr.length-1;i++){
+
+for(int j=0;j<=arr[i].length-1;j++){
+System.out.println("provide value for row = "+i+" and for column = "+ j);
+arr[i][j] = sc.nextInt();
+}
+
 }
 sc.close();
 
-System.out.println("your 2D array = ");
+System.out.println("sum of your 2D array: ");
+int sum = 0;
 
-for(int i = 0 ; i<= arr.length-1;i++){
-  for(int j = 0; j<= arr[i].length-1;j++){
-    System.out.print(arr[i][j]+" ");
-  }
-    System.out.println();
+for(int i=0; i<=arr.length-1;i++){
+
+for(int j=0;j<=arr[i].length-1;j++){
+sum = sum + arr[i][j];
+}
 
 }
+System.out.println(sum);
 
   }
 }
