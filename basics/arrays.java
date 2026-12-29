@@ -212,7 +212,7 @@ public class arrays {
 // }
 // sc.close();
 
-// System.out.println("sum of your 2D array: ");
+// System.out.println("multiplication of your 2D array: ");
 // int sum = 0;
 
 // for(int i=0; i<=arr.length-1;i++){
@@ -239,17 +239,19 @@ arr[i][j] = sc.nextInt();
 }
 sc.close();
 
-System.out.println("sum of your 2D array: ");
-int mul = 1;
+System.out.println("greatest element of your 2D array: ");
+int max = arr[0][0];
 
 for(int i=0; i<=arr.length-1;i++){
 
 for(int j=0;j<=arr[i].length-1;j++){
-mul = mul * arr[i][j];
+if (arr[i][j]>max) {
+  max = arr[i][j];
+}
 }
 
 }
-System.out.println(mul);
+System.out.println(max);
 
 
   }
