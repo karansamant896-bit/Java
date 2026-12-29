@@ -239,19 +239,19 @@ arr[i][j] = sc.nextInt();
 }
 sc.close();
 
-System.out.println("greatest element of your 2D array: ");
-int max = arr[0][0];
+System.out.println("smallest element of your 2D array: ");
+int min = arr[0][0];
 
 for(int i=0; i<=arr.length-1;i++){
 
 for(int j=0;j<=arr[i].length-1;j++){
-if (arr[i][j]>max) {
-  max = arr[i][j];
+if (arr[i][j]<min) {
+  min = arr[i][j];
 }
 }
 
 }
-System.out.println(max);
+System.out.println(min);
 
 
   }
