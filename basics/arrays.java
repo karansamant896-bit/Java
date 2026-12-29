@@ -1,5 +1,6 @@
 package basics;
 
+import java.util.Scanner;
 
 public class arrays {
   public static void main() {
@@ -150,26 +151,48 @@ public class arrays {
 // System.err.println();
 // }
 
-int arr[][] = {{1,2},
-               {3,4,6,0,10},
-               {80,1,42},
-               {5,7,32,6},
-               {1}};
+// int arr[][] = {{1,2},
+//                {3,4,6,0,10},
+//                {80,1,42},
+//                {5,7,32,6},
+//                {1}};
 
-int rl = arr.length;
+// int rl = arr.length;
 
-for(int rowindex = 0 ; rowindex <= rl-1;rowindex++){
-  int cl = arr[rowindex].length;
-  for(int colindex = 0 ; colindex <= cl-1;colindex++){
-System.out.print(arr[rowindex][colindex] + " ");
+// for(int rowindex = 0 ; rowindex <= rl-1;rowindex++){
+//   int cl = arr[rowindex].length;
+//   for(int colindex = 0 ; colindex <= cl-1;colindex++){
+// System.out.print(arr[rowindex][colindex] + " ");
+
+//   }
+
+// System.err.println();
+// }
+
+
+
+
+int arr[][] = new int[2][3];
+Scanner sc = new Scanner(System.in);
+
+for(int i=0;i<=arr.length-1;i++){
+  for(int j =0; j<=arr[i].length-1;j++){
+    System.out.println("provide value for row = "+i+" and for column = "+ j);
+    arr[i][j] = sc.nextInt();
 
   }
-
-System.err.println();
 }
+sc.close();
 
+System.out.println("your 2D array = ");
 
+for(int i = 0 ; i<= arr.length-1;i++){
+  for(int j = 0; j<= arr[i].length-1;j++){
+    System.out.print(arr[i][j]+" ");
+  }
+    System.out.println();
 
+}
 
   }
 }
