@@ -61,18 +61,40 @@ public class arrays {
     // }
 
 
-    int arr[] = new int[5];
-    Scanner sc = new Scanner(System.in);
-    int n = arr.length;
-    int sum = 0;
+//     int arr[] = new int[5];
+//     Scanner sc = new Scanner(System.in);
+//     int n = arr.length;
+//     int sum = 0;
 
-    for(int i = 0; i<= n-1;i++){
-      System.out.println("provide the input for index "+i);
-      arr[i] = sc.nextInt();
-      sum = sum + arr[i];
-    }
-System.out.println("sum of the elements in your: " + sum);
+//     for(int i = 0; i<= n-1;i++){
+//       System.out.println("provide the input for index "+i);
+//       arr[i] = sc.nextInt();
+//       sum = sum + arr[i];
+//     }
+// System.out.println("sum of the elements in your: " + sum);
+
+// sc.close();
+
+
+
+int arr[] = new int[5];
+Scanner sc = new Scanner(System.in);
+int n = arr.length;
+int sum = 1;
+
+for(int i = 0; i<=n-1;i++){
+System.out.println("Provide the input for the index "+i);
+ arr[i] = sc.nextInt();
+ sum = sum*arr[i];
+}
+System.out.println("multiplication of all the values in your array: "+sum);
 
 sc.close();
+
+
+
+
+
+
   }
 }
