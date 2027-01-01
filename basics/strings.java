@@ -6,13 +6,20 @@ public static void main(){
   // String lastname = "singh samant";
   // System.out.println(firstname + " " + lastname);
 
-  String name1 = "Gauri";
+  String name1 = "GAURI";
   String name2 = "Gauri";
 
-  if (name1==name2) {
+  // if (name1==name2) {
+  //   System.out.println("both are same");
+  // }
+  // else{
+  //   System.out.println("not same");
+  // }
+
+  if (name1.equals(name2)) {
     System.out.println("both are same");
   }
-  else{
+   else{
     System.out.println("not same");
   }
 }
