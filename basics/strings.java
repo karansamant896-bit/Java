@@ -2,9 +2,19 @@ package basics;
 
 public class strings {
 public static void main(){
-  String firstname = "karan";
-  String lastname = "singh samant";
-  System.out.println(firstname + " " + lastname);
+  // String firstname = "karan";
+  // String lastname = "singh samant";
+  // System.out.println(firstname + " " + lastname);
+
+  String name1 = "Gauri";
+  String name2 = "Gauri";
+
+  if (name1==name2) {
+    System.out.println("both are same");
+  }
+  else{
+    System.out.println("not same");
+  }
 }
   
 }
