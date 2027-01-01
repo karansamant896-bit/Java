@@ -2,7 +2,7 @@ package basics;
 
 import java.util.Scanner;
 
-import javax.sound.sampled.Line;
+
 
 public class strings {
 public static void main(){
